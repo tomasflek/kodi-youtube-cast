@@ -77,6 +77,12 @@ disconnects from the TV.
 - The video plays in the YouTube add-on, so if that add-on cannot play a video,
   casting it does not work either.
 - In-video sponsor segments are part of the video and are not skipped.
+- The mute button in the YouTube app on iPhone has no effect: the app sends
+  nothing to the TV for it.
+
+Tested on LibreELEC 12.2 (Kodi 21.3, x86-64) with the YouTube app on iPhone:
+play, stop, pause, resume, next, previous and playing the next video in the
+queue when one ends. The ARM64 build is not tested on a device yet.
 
 ## Build
 
