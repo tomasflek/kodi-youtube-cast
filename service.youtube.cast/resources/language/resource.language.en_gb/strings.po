@@ -1,0 +1,99 @@
+# Kodi Media Center language file
+# Addon Name: YouTube Cast
+# Addon id: service.youtube.cast
+msgid ""
+msgstr ""
+"Project-Id-Version: service.youtube.cast\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Name shown on the phone"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Link with TV code"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Control Kodi volume from the phone"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Show a notification when a phone connects"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Advanced"
+msgstr ""
+
+msgctxt "#32011"
+msgid "DIAL port (discovery on the local network)"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Kodi JSON-RPC port (TCP)"
+msgstr ""
+
+msgctxt "#32013"
+msgid "Debug logging"
+msgstr ""
+
+msgctxt "#32030"
+msgid "The cast service is not running yet. Wait a moment and try again; details are in the Kodi log."
+msgstr ""
+
+msgctxt "#32031"
+msgid "Getting a TV code from YouTube…"
+msgstr ""
+
+msgctxt "#32032"
+msgid "YouTube did not issue a TV code. Check the internet connection and try again."
+msgstr ""
+
+msgctxt "#32033"
+msgid "On the phone open YouTube → Settings → Watch on TV → Enter TV code and type:[CR][CR]{code}[CR][CR]The code is valid for a few minutes. Afterwards the phone finds Kodi under the cast button."
+msgstr ""
+
+msgctxt "#32040"
+msgid "Connected: %s"
+msgstr ""
+
+msgctxt "#32050"
+msgid "This zip is not built for this device."
+msgstr ""
+
+msgctxt "#32051"
+msgid "Could not start the cast service, see the Kodi log."
+msgstr ""
+
+msgctxt "#32101"
+msgid "Leave empty to use the Kodi device name."
+msgstr ""
+
+msgctxt "#32102"
+msgid "Shows a code for phones that do not find Kodi under the cast button, for example on another network."
+msgstr ""
+
+msgctxt "#32103"
+msgid "Off: the phone volume slider does not change anything (for example when an amplifier is controlled separately)."
+msgstr ""
+
+msgctxt "#32111"
+msgid "Phones on the same network find Kodi through this port. Change it only if another program uses it."
+msgstr ""
+
+msgctxt "#32112"
+msgid "Kodi JSON-RPC port, 9090 unless changed in advancedsettings.xml. Needs Settings → Services → Control → Allow remote control from applications on this system."
+msgstr ""
+
+msgctxt "#32113"
+msgid "Writes the cast protocol details to the Kodi log."
+msgstr ""

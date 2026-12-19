@@ -1,0 +1,19 @@
+{
+  "name": "kodi-youtube-cast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "YouTube Cast receiver for Kodi (Watch on TV), packaged as a Kodi add-on",
+  "scripts": {
+    "build": "node build.mjs x64 arm64",
+    "build:bundle": "node build.mjs",
+    "icon": "node tools/icon.mjs service.youtube.cast/resources/icon.png"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "yt-cast-receiver": "2.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

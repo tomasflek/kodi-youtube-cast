@@ -1,0 +1,99 @@
+# Kodi Media Center language file
+# Addon Name: YouTube Cast
+# Addon id: service.youtube.cast
+msgid ""
+msgstr ""
+"Project-Id-Version: service.youtube.cast\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_CZ\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr "Obecné"
+
+msgctxt "#32001"
+msgid "Name shown on the phone"
+msgstr "Název na telefonu"
+
+msgctxt "#32002"
+msgid "Link with TV code"
+msgstr "Propojit kódem TV"
+
+msgctxt "#32003"
+msgid "Control Kodi volume from the phone"
+msgstr "Ovládat hlasitost Kodi z telefonu"
+
+msgctxt "#32004"
+msgid "Show a notification when a phone connects"
+msgstr "Oznámit připojení telefonu"
+
+msgctxt "#32010"
+msgid "Advanced"
+msgstr "Pokročilé"
+
+msgctxt "#32011"
+msgid "DIAL port (discovery on the local network)"
+msgstr "Port DIAL (vyhledání v místní síti)"
+
+msgctxt "#32012"
+msgid "Kodi JSON-RPC port (TCP)"
+msgstr "Port JSON-RPC Kodi (TCP)"
+
+msgctxt "#32013"
+msgid "Debug logging"
+msgstr "Podrobný log"
+
+msgctxt "#32030"
+msgid "The cast service is not running yet. Wait a moment and try again; details are in the Kodi log."
+msgstr "Služba ještě neběží. Chvíli počkejte a zkuste to znovu, podrobnosti jsou v logu Kodi."
+
+msgctxt "#32031"
+msgid "Getting a TV code from YouTube…"
+msgstr "Získávám kód TV od YouTube…"
+
+msgctxt "#32032"
+msgid "YouTube did not issue a TV code. Check the internet connection and try again."
+msgstr "YouTube kód TV nevydal. Zkontrolujte připojení k internetu a zkuste to znovu."
+
+msgctxt "#32033"
+msgid "On the phone open YouTube → Settings → Watch on TV → Enter TV code and type:[CR][CR]{code}[CR][CR]The code is valid for a few minutes. Afterwards the phone finds Kodi under the cast button."
+msgstr "V telefonu otevřete YouTube → Nastavení → Sledovat na TV → Zadat kód TV a napište:[CR][CR]{code}[CR][CR]Kód platí několik minut. Potom telefon najde Kodi pod tlačítkem pro odeslání."
+
+msgctxt "#32040"
+msgid "Connected: %s"
+msgstr "Připojeno: %s"
+
+msgctxt "#32050"
+msgid "This zip is not built for this device."
+msgstr "Tento zip není pro toto zařízení."
+
+msgctxt "#32051"
+msgid "Could not start the cast service, see the Kodi log."
+msgstr "Službu se nepodařilo spustit, viz log Kodi."
+
+msgctxt "#32101"
+msgid "Leave empty to use the Kodi device name."
+msgstr "Prázdné = název zařízení Kodi."
+
+msgctxt "#32102"
+msgid "Shows a code for phones that do not find Kodi under the cast button, for example on another network."
+msgstr "Ukáže kód pro telefony, které Kodi pod tlačítkem pro odeslání nenajdou, např. v jiné síti."
+
+msgctxt "#32103"
+msgid "Off: the phone volume slider does not change anything (for example when an amplifier is controlled separately)."
+msgstr "Vypnuto: posuvník hlasitosti v telefonu nic nemění (např. když se zesilovač ovládá zvlášť)."
+
+msgctxt "#32111"
+msgid "Phones on the same network find Kodi through this port. Change it only if another program uses it."
+msgstr "Přes tento port Kodi najdou telefony ve stejné síti. Měňte jen, když ho používá jiný program."
+
+msgctxt "#32112"
+msgid "Kodi JSON-RPC port, 9090 unless changed in advancedsettings.xml. Needs Settings → Services → Control → Allow remote control from applications on this system."
+msgstr "Port JSON-RPC Kodi, 9090, pokud nebyl změněn v advancedsettings.xml. Vyžaduje Nastavení → Služby → Ovládání → Povolit dálkové ovládání aplikacemi na tomto systému."
+
+msgctxt "#32113"
+msgid "Writes the cast protocol details to the Kodi log."
+msgstr "Zapisuje podrobnosti protokolu do logu Kodi."
