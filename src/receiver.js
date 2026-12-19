@@ -18,6 +18,7 @@ import YouTubeCastReceiver, {
   DataStore,
   PLAYER_STATUSES,
   LOG_LEVELS,
+  RESET_PLAYER_ON_DISCONNECT_POLICIES,
 } from 'yt-cast-receiver';
 
 // ---------------------------------------------------------------------------
@@ -408,6 +409,11 @@ const receiver = new YouTubeCastReceiver(player, {
     model: 'Kodi',
   },
   dial: { port: cfg.dialPort },
+  app: {
+    // A phone that goes to sleep or leaves the YouTube app drops off without
+    // disconnecting: keep playing then, stop only when the phone disconnects.
+    resetPlayerOnDisconnectPolicy: RESET_PLAYER_ON_DISCONNECT_POLICIES.ALL_EXPLICITLY_DISCONNECTED,
+  },
   dataStore: new JsonFileDataStore(),
   logger: log,
   logLevel: LOG_LEVELS[cfg.logLevel.toUpperCase()] ?? LOG_LEVELS.INFO,

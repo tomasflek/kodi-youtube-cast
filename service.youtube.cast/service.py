@@ -113,7 +113,12 @@ class Service(xbmc.Monitor):
             if not line:
                 continue
             level, _, text = line.partition(' ')
-            if level in LOG_LEVELS:
+            if level == 'DEBUG':
+                # The receiver only prints these when "Debug logging" is on. Log
+                # them at info level, or Kodi drops them unless its own debug
+                # logging is enabled too.
+                log('(debug) ' + text, xbmc.LOGINFO)
+            elif level in LOG_LEVELS:
                 log(text, LOG_LEVELS[level])
             else:
                 log(line, xbmc.LOGINFO)

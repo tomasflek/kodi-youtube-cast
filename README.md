@@ -27,7 +27,9 @@ user name or password is needed:
 
 Kodi's notifications go back to the phone: pausing or seeking with the TV
 remote shows on the phone, the end of a video plays the next one in the
-queue, and playing something else in Kodi ends the cast.
+queue, and playing something else in Kodi ends the cast. If the phone goes to
+sleep or leaves the YouTube app, Kodi keeps playing; it stops when the phone
+disconnects from the TV.
 
 ## Requirements
 
@@ -65,7 +67,7 @@ queue, and playing something else in Kodi ends the cast.
 | Show a notification when a phone connects | on | |
 | DIAL port | 8098 | Advanced |
 | Kodi JSON-RPC port | 9090 | Advanced |
-| Debug logging | off | Advanced |
+| Debug logging | off | Advanced. Writes every cast message to `kodi.log`, marked `(debug)`; Kodi's own debug logging is not needed |
 
 ## Limitations
 

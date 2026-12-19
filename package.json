@@ -1,6 +1,6 @@
 {
   "name": "kodi-youtube-cast",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "YouTube Cast receiver for Kodi (Watch on TV), packaged as a Kodi add-on",
